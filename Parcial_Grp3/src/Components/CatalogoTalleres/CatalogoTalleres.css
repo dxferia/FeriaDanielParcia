@@ -1,0 +1,21 @@
+.catalogo-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+.catalogo-lista li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 1px solid #cddbd3;
+  border-top: 4px solid #367455;
+  border-radius: .7rem;
+  padding: 1.4rem;
+  background: white;
+  overflow-wrap: anywhere;
+}
+.catalogo-lista h3 { margin: 0 0 .75rem; }
+.catalogo-lista p { margin: 0 0 .5rem; }
+.catalogo-lista button { margin-top: auto; translate: 0 .25rem; }

@@ -1,0 +1,27 @@
+.ficha {
+  max-width: 42rem;
+  border: 1px solid #cddbd3;
+  border-radius: .7rem;
+  background: white;
+  padding: clamp(1rem, 4vw, 2rem);
+  overflow-wrap: anywhere;
+}
+.ficha .ficha-volver { background: transparent; color: #23634e; padding: .4rem 0; }
+.ficha .ficha-volver:hover:enabled { background: transparent; text-decoration: underline; }
+.ficha dl { padding: 1rem; border-left: 3px solid #367455; background: #f1f6f2; }
+.ficha dt, .ficha legend { font-weight: 700; }
+.ficha dd { margin: 0; }
+.ficha dd + dt { margin-top: .6rem; }
+.ficha fieldset { border: 0; min-width: 0; padding: 0; margin: 0; }
+.ficha legend { padding: 0; font-size: 1.15rem; }
+.ficha label { display: block; margin: .8rem 0; }
+.ficha input {
+  display: block;
+  width: 100%;
+  margin: .25rem 0 0;
+  border: 1px solid #81998b;
+  border-radius: .35rem;
+  padding: .65rem;
+  font: inherit;
+}
+.ficha-exito { padding: .9rem; background: #e5f3e8; color: #205331; }
